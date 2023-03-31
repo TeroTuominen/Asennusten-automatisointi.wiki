@@ -17,8 +17,8 @@ https://www.digitalocean.com/community/tutorials/iptables-essentials-common-fire
 * cd /etc/ssh/
 * nano sshd_config
 
-`
-PermitRootLogin yes
+
+`PermitRootLogin yes
 
 PubkeyAuthentication yes
 
