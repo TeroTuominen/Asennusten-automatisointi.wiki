@@ -5,8 +5,8 @@ Salliaksesi liikenteen SSH:ssa:
 
 `sudo iptables -A OUTPUT -p tcp --sport 22 -m conntrack --ctstate ESTABLISHED -j ACCEPT`
 
-nano /etc/gdm3/daemon.conf
-apt install openssh-server
+`nano /etc/gdm3/daemon.conf`
+`apt install openssh-server`
 
 * cd /root
 * mkdir .ssh
