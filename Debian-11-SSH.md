@@ -18,9 +18,9 @@ https://www.digitalocean.com/community/tutorials/iptables-essentials-common-fire
 * nano sshd_config
 
 `
-PermitRootLogin yes
-PubkeyAuthentication yes
-AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
+* PermitRootLogin yes
+* PubkeyAuthentication yes
+* AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
 
 
 * systemctl restart ssh
